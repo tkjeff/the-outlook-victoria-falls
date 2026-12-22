@@ -61,18 +61,18 @@ return(<>
 @keyframes dot{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-5px)}}
 .ob-launch{position:fixed;right:20px;bottom:20px;z-index:999;background:#00a651;color:#fff;border:none;border-radius:999px;padding:16px 22px;font-weight:900;cursor:pointer;animation:flick 1.6s infinite;font-size:15px}
 .ob-panel{position:fixed;right:18px;bottom:86px;z-index:999;width:min(400px,calc(100vw - 24px));height:min(620px,calc(100dvh - 110px));background:#f4f1ea;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;animation:pop .35s ease}
-.ob-head{background:linear-gradient(135deg,#072018,#0b6b3a);color:#fff;padding:18px}
+.ob-head{background:linear-gradient(135deg,#2b241c,#9c7c4c);color:#fff;padding:18px}
 .ob-body{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
 .ob-msg{max-width:84%;padding:12px 15px;border-radius:18px;line-height:1.55;white-space:pre-line;font-size:14.5px}
 .ob-bot{background:#fff;color:#14231d;border-bottom-left-radius:5px;align-self:flex-start;box-shadow:0 4px 14px rgba(0,0,0,.07)}
-.ob-user{background:#0b6b3a;color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.ob-user{background:#9c7c4c;color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
 .ob-quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 10px}
-.ob-quick button{border:1.5px solid #0b6b3a;color:#0b6b3a;background:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer}
-.ob-quick button:hover{background:#0b6b3a;color:#fff}
+.ob-quick button{border:1.5px solid #9c7c4c;color:#9c7c4c;background:#fff;border-radius:999px;padding:9px 14px;font-weight:700;cursor:pointer}
+.ob-quick button:hover{background:#9c7c4c;color:#fff}
 .ob-input{display:flex;gap:8px;padding:12px;background:#fff;border-top:1px solid #e5e0d5}
 .ob-input input{flex:1;border:1px solid #ddd;border-radius:999px;padding:13px 16px;outline:none;color:#111;background:#fff}
 .ob-send{background:#c9a24b;border:none;border-radius:999px;padding:0 20px;font-weight:900;cursor:pointer;color:#071f17}
-.ob-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#0b6b3a;margin-right:4px;animation:dot 1s infinite}
+.ob-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#9c7c4c;margin-right:4px;animation:dot 1s infinite}
 `}</style>
 {open&&<div className="ob-panel">
 <div className="ob-head">
@@ -97,3 +97,4 @@ return(<>
 </div>}
 <button className="ob-launch" onClick={()=>setOpen(!open)}>{open?"Close":"AI Reservations"}</button>
 </>);}
+

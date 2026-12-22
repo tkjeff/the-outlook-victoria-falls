@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import OutlookBot from "../components/OutlookBot";
 const WA="263774944122";
-const slides=["/images/falls.jpg","/images/pool.jpg","/images/exterior.jpg","/images/dining.jpg"];
+const slides=["/images/hero-real.jpg","/images/falls.jpg","/images/pool.jpg","/images/dining.jpg"];
 const rooms=[
 ["Economy Room","20-21 m2","Sleeps 2","$110","/images/double.jpg","Smart, comfortable and perfect for solo travellers or couples exploring the Falls."],
 ["Standard Twin / Double","26-27 m2","Sleeps 2","$113","/images/twin.jpg","Extra space, garden calm and everything you need after a day of adventure."],
@@ -19,7 +19,7 @@ const [i,setI]=useState(0);
 useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%slides.length),4500);return()=>clearInterval(t)},[]);
 return(<main>
 <header className="nav">
-<div className="logo">THE <span>OUTLOOK</span></div>
+<div className="logo"><img src="/logo-outlook.jpg" alt="Outlook Africa Lodges"/></div>
 <nav>
 <a href="#story">Our Story</a><a href="#rooms">Rooms</a><a href="#offers">Offers</a><a href="#experiences">Experiences</a><a href="#gallery">Gallery</a>
 <a className="btn" href={"https://wa.me/"+WA} target="_blank">Book Now</a>
@@ -28,20 +28,20 @@ return(<main>
 <section className="hero">
 <img className="bg" src={slides[i]} alt="The Outlook Victoria Falls"/>
 <div className="hero-inner">
-<p className="eyebrow">Outlook Africa Lodges - Victoria Falls, Zimbabwe</p>
-<h1>Where the Falls<br/>become a feeling.</h1>
-<p>42 beautifully appointed rooms, warm Zimbabwean hospitality and the thunder of Victoria Falls minutes away. Book direct for our best rates.</p>
+<p className="eyebrow">Victoria Falls, Zimbabwe</p>
+<h1>Outlook Africa Lodges</h1>
+<p>Experience the beauty of Victoria Falls and the vibrant culture of Zimbabwe</p>
 <p style={{color:"#e3c06a",fontWeight:800}}>Rooms from $110/night - PAY 3 STAY 4 - Breakfast available</p>
 <a className="btn" href="#rooms">Explore Rooms</a>{" "}
 <a className="btn btn-outline" href={"https://wa.me/"+WA+"?text="+encodeURIComponent("Hello The Outlook, please help me book.")} target="_blank">WhatsApp Reservations</a>
 </div></section>
 
 <div className="booking">
-<div><small>Check In</small><b>Select dates</b></div>
+<div><small>Location</small><b>The Outlook</b></div>
+<div><small>Arrival</small><b>Select date</b></div>
+<div><small>Departure</small><b>Select date</b></div>
 <div><small>Guests</small><b>2 Adults</b></div>
-<div><small>Property</small><b>The Outlook</b></div>
-<div><small>Best Rate</small><b>From $110 / night</b></div>
-<div style={{display:"flex",alignItems:"center"}}><a className="btn btn-green" href={"https://wa.me/"+WA+"?text="+encodeURIComponent("Hello The Outlook, check availability for my dates please.")} target="_blank">Check Availability</a></div>
+<div style={{display:"flex",alignItems:"center"}}><a className="btn btn-green" href={"https://wa.me/"+WA+"?text="+encodeURIComponent("Hello The Outlook, BOOK for my dates please.")} target="_blank">BOOK</a></div>
 </div>
 
 <section id="story" className="section"><div className="split">
@@ -104,9 +104,10 @@ return(<main>
 </div></section>
 
 <footer className="footer">
-<div className="logo">THE <span>OUTLOOK</span></div>
+<div className="logo"><img src="/logo-outlook.jpg" alt="Outlook Africa Lodges"/></div>
 <p>Outlook Africa Lodges - The Outlook & The Little Outlook</p>
 <p style={{opacity:.6}}>Upgrade concept demo by SamuEl Holdings.Ai - Invest, Grow, Prosper</p>
 </footer>
 <OutlookBot/>
 </main>);}
+
