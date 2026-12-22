@@ -1,5 +1,4 @@
-﻿@import "tailwindcss";
-*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#faf7f1;color:#2b241c;font-family:Arial,Helvetica,sans-serif}
+﻿*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:#faf7f1;color:#2b241c;font-family:Arial,Helvetica,sans-serif}
 h1,h2,h3{font-family:Georgia,'Playfair Display','Times New Roman',serif;font-weight:500}
 .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:stretch;background:#fff;color:#2b241c;box-shadow:0 2px 20px rgba(0,0,0,.06);padding:0 0 0 4vw}
 .nav nav{display:flex;align-items:stretch}
@@ -40,4 +39,5 @@ h1,h2,h3{font-family:Georgia,'Playfair Display','Times New Roman',serif;font-wei
 .footer{background:#2b241c;color:#e8ddcb;padding:72px 5vw;text-align:center}
 .footer .logo{justify-content:center}.footer .logo img{height:70px;background:#fff;padding:8px}
 @media(max-width:860px){.nav a{display:none}.nav a.btn{display:flex}.logo img{height:48px}.booking{margin:18px 4vw 0}}
+
 
