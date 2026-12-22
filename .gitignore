@@ -1,0 +1,9 @@
+node_modules
+node_modules_partial/
+.next/
+.env*.local
+.vercel
+node_modules/
+.next/
+.env.local
+.env*.local
